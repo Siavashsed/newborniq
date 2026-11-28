@@ -695,5 +695,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Tummy Time Starts on Day One, and 3 Minutes Is Enough",
+    "slug": "tummy-time-newborns-start-how-long",
+    "meta_description": "Tummy time for newborns can start the day you get home, in 3-minute bursts. Here's how long to aim for and what to do if your baby hates it.",
+    "date": "November 28, 2026",
+    "date_iso": "2026-11-28",
+    "author": "Melissa Torres",
+    "image": "https://images.pexels.com/photos/32386178/pexels-photo-32386178.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "healthychildren.org",
+      "who.int",
+      "safetosleep.nichd.nih.gov",
+      "publications.aap.org"
+    ],
+    "posted_iso": "2026-11-28",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
