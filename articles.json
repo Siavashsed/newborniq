@@ -714,5 +714,42 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Offer the Pacifier at Sleep Time and Wait Until Feeding Is Steady",
+    "slug": "newborn-pacifier-when-to-introduce",
+    "meta_description": "Pacifier use in the newborn period: what the SIDS data shows, the real risks, and when a NICU nurse and mom of three says to introduce one.",
+    "date": "December 02, 2026",
+    "date_iso": "2026-12-02",
+    "author": "Melissa Torres",
+    "image": "https://images.pexels.com/photos/7973600/pexels-photo-7973600.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "publications.aap.org",
+      "cdc.gov",
+      "cochrane.org",
+      "ada.org"
+    ],
+    "posted_iso": "2026-12-02",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "RSV Shots for Newborns Finally Arrived in 2023, and Supply Ran Out Fast",
+    "slug": "rsv-newborn-protection-2023-approvals",
+    "meta_description": "The 2023 RSV approvals gave newborns real protection for the first time. A NICU nurse explains what Beyfortus and Abrysvo changed and how the shortage played out.",
+    "date": "December 18, 2023",
+    "date_iso": "2023-12-18",
+    "author": "Melissa Torres",
+    "image": "https://images.pexels.com/photos/4184972/pexels-photo-4184972.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "cdc.gov",
+      "nejm.org"
+    ],
+    "posted_iso": "2026-12-02",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
