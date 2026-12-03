@@ -751,5 +751,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Seven Newborn Gadgets Ranked: The $30 Sleep Sack Beats Most of Them",
+    "slug": "top-7-newborn-products-december-2026",
+    "meta_description": "A ranked look at seven trending newborn products this December, from sleep sacks to smart bassinets, and who each one is actually right for.",
+    "date": "December 03, 2026",
+    "date_iso": "2026-12-03",
+    "author": "Melissa Torres",
+    "image": "https://images.pexels.com/photos/4321706/pexels-photo-4321706.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "publications.aap.org",
+      "cdc.gov",
+      "fda.gov"
+    ],
+    "posted_iso": "2026-12-03",
+    "category": "Top Finds",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
