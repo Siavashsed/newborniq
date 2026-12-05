@@ -788,5 +788,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Preemie Comes Home Soon. Here's What I Check First",
+    "slug": "preemie-home-first-two-weeks-checklist",
+    "meta_description": "A NICU nurse's checklist for taking your preemie home: car seat, feeding logs, safe sleep, and when to call, covering the first two weeks.",
+    "date": "December 05, 2026",
+    "date_iso": "2026-12-05",
+    "author": "Melissa Torres",
+    "image": "https://images.pexels.com/photos/32830540/pexels-photo-32830540.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "cdc.gov",
+      "aap.org",
+      "publications.aap.org",
+      "who.int"
+    ],
+    "posted_iso": "2026-12-05",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
