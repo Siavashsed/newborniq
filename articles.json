@@ -807,5 +807,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Three Kids In, Here's How I'd Prep Older Siblings Now",
+    "slug": "preparing-older-siblings-new-baby",
+    "meta_description": "A NICU nurse and mom of three on preparing older siblings for a new baby: what timing, jobs, and routines worked, and what flopped.",
+    "date": "December 06, 2026",
+    "date_iso": "2026-12-06",
+    "author": "Melissa Torres",
+    "image": "https://images.pexels.com/photos/669151/pexels-photo-669151.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "healthychildren.org",
+      "pubmed.ncbi.nlm.nih.gov",
+      "cdc.gov"
+    ],
+    "posted_iso": "2026-12-06",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
