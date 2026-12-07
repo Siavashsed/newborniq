@@ -825,5 +825,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Newborn Sleep Cycles in Week One Have No Schedule, and That's Fine",
+    "slug": "newborn-sleep-cycles-week-one-expect",
+    "meta_description": "What newborn sleep cycles really look like in week one: how much, how broken up, and which signs matter. A NICU nurse's calm, evidence-based guide.",
+    "date": "December 07, 2026",
+    "date_iso": "2026-12-07",
+    "author": "Melissa Torres",
+    "image": "https://images.pexels.com/photos/32413034/pexels-photo-32413034.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "sleepfoundation.org",
+      "healthychildren.org",
+      "publications.aap.org"
+    ],
+    "posted_iso": "2026-12-07",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
