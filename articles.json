@@ -843,5 +843,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Swaddle Loose at the Hips and Quit at the First Roll",
+    "slug": "swaddle-loose-hips-stop-rolling",
+    "meta_description": "Swaddle with snug arms and loose hips, and stop at the first sign of rolling. A NICU nurse and mom of three explains the wrap and the cutoff.",
+    "date": "December 08, 2026",
+    "date_iso": "2026-12-08",
+    "author": "Melissa Torres",
+    "image": "https://images.pexels.com/photos/18904681/pexels-photo-18904681.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "publications.aap.org",
+      "hipdysplasia.org"
+    ],
+    "posted_iso": "2026-12-08",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
