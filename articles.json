@@ -860,5 +860,42 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Seven Newborn Products Worth Your Money This December, Ranked",
+    "slug": "top-7-newborn-products-december-2026-2",
+    "meta_description": "A ranked look at seven newborn products worth knowing about in December 2026, what sets each apart, and which parents they actually suit.",
+    "date": "December 09, 2026",
+    "date_iso": "2026-12-09",
+    "author": "Melissa Torres",
+    "image": "https://images.pexels.com/photos/37827066/pexels-photo-37827066.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "publications.aap.org",
+      "cdc.gov"
+    ],
+    "posted_iso": "2026-12-09",
+    "category": "Top Finds",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Nirsevimab Finally Gives Newborns an RSV Shot, and the Rollout Is Messy",
+    "slug": "nirsevimab-rsv-shot-newborns-2023",
+    "meta_description": "The FDA approved nirsevimab for infant RSV in July 2023. Here's what a NICU nurse and mom of three thinks about the shot, the shortage, and who gets it.",
+    "date": "June 06, 2023",
+    "date_iso": "2023-06-06",
+    "author": "Melissa Torres",
+    "image": "https://images.pexels.com/photos/8991885/pexels-photo-8991885.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "fda.gov",
+      "nejm.org",
+      "cdc.gov"
+    ],
+    "posted_iso": "2026-12-09",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
