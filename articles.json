@@ -897,5 +897,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Safe Sleep Rules From the AAP, Minus the Panic",
+    "slug": "what-aap-safe-sleep-rules-mean-at-home",
+    "meta_description": "Safe sleep guidelines from the AAP in plain English: what to do every night, what to skip, and which rules are firmer than they sound.",
+    "date": "December 10, 2026",
+    "date_iso": "2026-12-10",
+    "author": "Melissa Torres",
+    "image": "https://images.pexels.com/photos/34689197/pexels-photo-34689197.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "publications.aap.org",
+      "safetosleep.nichd.nih.gov",
+      "cpsc.gov"
+    ],
+    "posted_iso": "2026-12-10",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
