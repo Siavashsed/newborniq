@@ -915,5 +915,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "On-Demand Feeding Beats the Clock, Even When Your Newborn Eats Every 90 Minutes",
+    "slug": "newborn-feeding-on-demand-evidence",
+    "meta_description": "Newborn feeding schedule vs on-demand: what the evidence says, when a clock helps, and how a NICU nurse and mom of three handles both.",
+    "date": "December 11, 2026",
+    "date_iso": "2026-12-11",
+    "author": "Melissa Torres",
+    "image": "https://images.pexels.com/photos/19773994/pexels-photo-19773994.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "healthychildren.org",
+      "who.int",
+      "pubmed.ncbi.nlm.nih.gov"
+    ],
+    "posted_iso": "2026-12-11",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
