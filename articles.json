@@ -933,5 +933,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Count Diapers and Weigh-Ins, Not Minutes, to Know Your Newborn Is Fed",
+    "slug": "newborn-getting-enough-milk",
+    "meta_description": "Wondering if your newborn is getting enough milk? Diapers, weight checks and a few feeding cues tell you more than the clock. A NICU nurse explains.",
+    "date": "December 12, 2026",
+    "date_iso": "2026-12-12",
+    "author": "Melissa Torres",
+    "image": "https://images.pexels.com/photos/11973354/pexels-photo-11973354.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "healthychildren.org",
+      "cdc.gov",
+      "newbornweight.org"
+    ],
+    "posted_iso": "2026-12-12",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
