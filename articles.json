@@ -951,5 +951,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Most Baby Gear Is Wasted Money, and Three Purchases Aren't",
+    "slug": "baby-gear-worth-buying-vs-wasting-money",
+    "meta_description": "A NICU nurse and mother of three sorts baby gear into what earns its price and what sits unused, with safety data behind each call.",
+    "date": "December 14, 2026",
+    "date_iso": "2026-12-14",
+    "author": "Melissa Torres",
+    "image": "https://images.pexels.com/photos/11947827/pexels-photo-11947827.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nhtsa.gov",
+      "publications.aap.org",
+      "cpsc.gov"
+    ],
+    "posted_iso": "2026-12-14",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
