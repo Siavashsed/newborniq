@@ -987,5 +987,43 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Newborn Doesn't Need a Schedule, Just a Predictable Order",
+    "slug": "newborn-routine-order-not-schedule",
+    "meta_description": "A newborn routine built on sequence, not clock times. A NICU nurse and mother of three explains what to anchor and what to let go.",
+    "date": "December 17, 2026",
+    "date_iso": "2026-12-17",
+    "author": "Melissa Torres",
+    "image": "https://images.pexels.com/photos/35858306/pexels-photo-35858306.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "sleepfoundation.org",
+      "aap.org",
+      "cdc.gov"
+    ],
+    "posted_iso": "2026-12-17",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "The Hospital Rule That Split COVID Moms From Newborns Didn't Last",
+    "slug": "covid-newborn-separation-guidance",
+    "meta_description": "In 2020, hospitals separated newborns from mothers with COVID-19, then reversed course. Here's what the evidence showed and what it means for your delivery.",
+    "date": "July 11, 2020",
+    "date_iso": "2020-07-11",
+    "author": "Melissa Torres",
+    "image": "https://images.pexels.com/photos/13923483/pexels-photo-13923483.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "aap.org",
+      "cdc.gov",
+      "who.int",
+      "thelancet.com"
+    ],
+    "posted_iso": "2026-12-17",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
