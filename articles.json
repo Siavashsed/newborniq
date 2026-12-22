@@ -1045,5 +1045,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "At 100.4\u00b0F, a Young Baby Needs a Doctor Now",
+    "slug": "newborn-fever-100-4-three-months",
+    "meta_description": "Why a newborn fever of 100.4\u00b0F matters in the first three months, how to take the temperature, and what happens at the hospital.",
+    "date": "December 22, 2026",
+    "date_iso": "2026-12-22",
+    "author": "Melissa Torres",
+    "image": "https://images.pexels.com/photos/2721581/pexels-photo-2721581.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "doi.org",
+      "healthychildren.org"
+    ],
+    "posted_iso": "2026-12-22",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
