@@ -1062,5 +1062,44 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "A 100.4\u00b0F Newborn Fever Can't Wait Until Morning",
+    "slug": "newborn-fever-100-4-emergency",
+    "meta_description": "A newborn fever of 100.4\u00b0F in a baby under 3 months needs a doctor now. What to do, what the ER may test, and what to skip.",
+    "date": "December 24, 2026",
+    "date_iso": "2026-12-24",
+    "author": "NewbornIQ Editorial Team",
+    "image": "https://images.pexels.com/photos/29887806/pexels-photo-29887806.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "jamanetwork.com",
+      "publications.aap.org",
+      "healthychildren.org",
+      "nice.org.uk"
+    ],
+    "posted_iso": "2026-12-24",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "The RSV Shot Arrived in 2023. Then It Ran Short.",
+    "slug": "2023-rsv-shot-newborns-shortage",
+    "meta_description": "2023 brought newborns real RSV protection: nirsevimab and a pregnancy vaccine. What the shortage meant and what parents should ask.",
+    "date": "December 28, 2023",
+    "date_iso": "2023-12-28",
+    "author": "Melissa Torres",
+    "image": "https://images.pexels.com/photos/9155038/pexels-photo-9155038.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "fda.gov",
+      "cdc.gov",
+      "nejm.org",
+      "emergency.cdc.gov"
+    ],
+    "posted_iso": "2026-12-24",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
