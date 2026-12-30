@@ -1178,5 +1178,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Breastfed Baby Can Take a Bottle Without Chugging It",
+    "slug": "bottle-for-breastfed-baby",
+    "meta_description": "Introducing a bottle to a breastfed baby: when to start, how to pace feeds, and what to try when your baby refuses.",
+    "date": "December 30, 2026",
+    "date_iso": "2026-12-30",
+    "author": "Melissa Torres",
+    "image": "https://images.pexels.com/photos/6392890/pexels-photo-6392890.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "publications.aap.org",
+      "pubmed.ncbi.nlm.nih.gov",
+      "cdc.gov"
+    ],
+    "posted_iso": "2026-12-30",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
