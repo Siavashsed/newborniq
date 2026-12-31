@@ -1196,5 +1196,42 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Start the Bottle Around Week 4, Then Slow It Down",
+    "slug": "introducing-bottle-breastfed-baby-paced-feeding",
+    "meta_description": "When to introduce a bottle to a breastfed baby, how to do paced feeding, how much milk to pour, and what to try if your baby refuses.",
+    "date": "December 31, 2026",
+    "date_iso": "2026-12-31",
+    "author": "Melissa Torres",
+    "image": "https://images.pexels.com/photos/27178069/pexels-photo-27178069.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "pubmed.ncbi.nlm.nih.gov",
+      "cdc.gov"
+    ],
+    "posted_iso": "2026-12-31",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Flat, Firm, No Incline: Pediatricians Redraw Safe Sleep for 2022",
+    "slug": "aap-2022-safe-sleep-recommendations",
+    "meta_description": "The AAP's 2022 safe sleep update says babies need a flat, non-inclined surface. Here's what changed and what it means at 3 a.m.",
+    "date": "January 21, 2022",
+    "date_iso": "2022-01-21",
+    "author": "Melissa Torres",
+    "image": "https://images.pexels.com/photos/36884140/pexels-photo-36884140.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "publications.aap.org",
+      "congress.gov",
+      "cpsc.gov",
+      "bfmed.org"
+    ],
+    "posted_iso": "2026-12-31",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
