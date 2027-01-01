@@ -1233,5 +1233,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Week One Sleep Has No Schedule. Watch the Feeds Instead.",
+    "slug": "week-one-newborn-sleep-feeds",
+    "meta_description": "Newborn sleep cycles in week one are short and random. What's normal, when to wake your baby, and which signs mean call the doctor.",
+    "date": "January 01, 2027",
+    "date_iso": "2027-01-01",
+    "author": "NewbornIQ Editorial",
+    "image": "https://images.pexels.com/photos/27177604/pexels-photo-27177604.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "stanfordchildrens.org",
+      "healthychildren.org",
+      "pubmed.ncbi.nlm.nih.gov",
+      "publications.aap.org"
+    ],
+    "posted_iso": "2027-01-01",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
